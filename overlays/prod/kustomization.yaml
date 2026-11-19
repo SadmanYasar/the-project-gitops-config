@@ -11,4 +11,4 @@ resources:
 images:
 - name: PROJECT/IMAGE
   newName: asia-south1-docker.pkg.dev/dwk-gke-513220/my-artifact/the-project
-  newTag: "4.9"
+  newTag: "4.10"
