@@ -3,6 +3,7 @@ kind: Kustomization
 
 resources:
   - configmap.yaml
+  - external-secret.yaml
   - persistent-volume-claim.yaml
   - postgres-service.yaml
   - postgres-statefulset.yaml
