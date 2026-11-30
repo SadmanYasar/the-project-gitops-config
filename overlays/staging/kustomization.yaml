@@ -12,4 +12,4 @@ patches:
 images:
 - name: PROJECT/IMAGE
   newName: asia-south1-docker.pkg.dev/dwk-gke-513220/my-artifact/the-project
-  newTag: staging-b4554eab53d84c20158468546e6585bd86f35572
+  newTag: staging-254e3e31f1edcd28abac49abf9d267fa15c3b64b
